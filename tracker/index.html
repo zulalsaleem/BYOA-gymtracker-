@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Days & Eggs Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="main-bg"></div>
+  <div class="container glass">
+    <header>
+      <div class="logo-row">
+        <span class="logo">🏋️‍♂️</span>
+        <h1>Gym Days & Eggs Tracker</h1>
+      </div>
+      <div class="month-nav">
+        <button id="prev-month" class="month-btn">&#8592;</button>
+        <span id="month-label"></span>
+        <button id="next-month" class="month-btn">&#8594;</button>
+      </div>
+    </header>
+    <section id="stats"></section>
+    <section id="streaks"></section>
+    <section id="calendar"></section>
+  </div>
+  <!-- Eggs & Workout Modal -->
+  <div id="eggs-modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="close-modal" class="close">&times;</span>
+      <h2>Log Your Gym Day</h2>
+      <p id="modal-date"></p>
+      <label>Workout Types:
+        <div id="workout-types-group" class="workout-types-group">
+          <label><input type="checkbox" value="Chest" class="workout-type-checkbox" /> Chest</label>
+          <label><input type="checkbox" value="Back" class="workout-type-checkbox" /> Back</label>
+          <label><input type="checkbox" value="Biceps" class="workout-type-checkbox" /> Biceps</label>
+          <label><input type="checkbox" value="Triceps" class="workout-type-checkbox" /> Triceps</label>
+          <label><input type="checkbox" value="Abs" class="workout-type-checkbox" /> Abs</label>
+          <label><input type="checkbox" value="Shoulders" class="workout-type-checkbox" /> Shoulders</label>
+          <label><input type="checkbox" value="Legs" class="workout-type-checkbox" /> Legs</label>
+          <label><input type="checkbox" value="Cardio" class="workout-type-checkbox" /> Cardio</label>
+          <label><input type="checkbox" value="Yoga" class="workout-type-checkbox" /> Yoga</label>
+          <label><input type="checkbox" value="Rest" class="workout-type-checkbox" /> Rest</label>
+        </div>
+      </label>
+      <label>Start Time:
+        <input type="time" id="start-time-input" />
+      </label>
+      <label>End Time:
+        <input type="time" id="end-time-input" />
+      </label>
+      <label>Eggs Eaten:
+        <input type="number" id="eggs-input" min="0" max="30" />
+      </label>
+      <label>Notes:
+        <input type="text" id="notes-input" maxlength="40" placeholder="e.g. PR on squats!" />
+      </label>
+      <button id="save-eggs">Save</button>
+      <button id="delete-day" class="danger-btn">Delete</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
